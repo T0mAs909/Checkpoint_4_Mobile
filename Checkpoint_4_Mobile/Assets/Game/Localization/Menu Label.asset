@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5be51871efa6c3e4eae1703925c8f5ac, type: 3}
+  m_Name: Menu Label
+  m_EditorClassIdentifier: Unity.Localization.Editor::UnityEditor.Localization.StringTableCollection
+  m_SharedTableData: {fileID: 11400000, guid: 09ccb544fe49f274e8169d85a4a50db1, type: 2}
+  m_Tables:
+  - {fileID: 11400000, guid: 4deaab1c7fba4ab4f960603a0cb6f46c, type: 2}
+  - {fileID: 11400000, guid: 462e8600d21210c4ba44b88cd161793a, type: 2}
+  - {fileID: 11400000, guid: 95a14dc9602876e438af5669b0989324, type: 2}
+  - {fileID: 11400000, guid: c9b1df48de424454992867768cc206a4, type: 2}
+  - {fileID: 11400000, guid: 1c4d80e5e95915349b040048c2a98a46, type: 2}
+  - {fileID: 11400000, guid: 54f3e7c32123d854984394f03675b659, type: 2}
+  m_Extensions: []
+  m_Group: String Table
+  references:
+    version: 2
+    RefIds: []

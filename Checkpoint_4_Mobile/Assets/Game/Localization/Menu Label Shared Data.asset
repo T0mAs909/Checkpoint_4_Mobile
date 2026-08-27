@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: Menu Label Shared Data
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
+  m_TableCollectionName: Menu Label
+  m_TableCollectionNameGuidString: 09ccb544fe49f274e8169d85a4a50db1
+  m_Entries:
+  - m_Id: 2698860810240
+    m_Key: mainMenu.Menu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4339760615424
+    m_Key: mainMenu.Volume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13146364563456
+    m_Key: mainMenu.Play
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13180606861312
+    m_Key: mainMenu.Settings
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13245601796096
+    m_Key: mainMenu.Controls
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13281572147200
+    m_Key: mainMenu.Save
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13325595561984
+    m_Key: mainMenu.Connect
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13354649505792
+    m_Key: mainMenu.Shop
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13378674479104
+    m_Key: mainMenu.Website
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13406902145024
+    m_Key: mainMenu.Quit
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 3781524574998102290
+  references:
+    version: 2
+    RefIds:
+    - rid: 3781524574998102290
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1787829392496

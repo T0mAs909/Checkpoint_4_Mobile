@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Menu Label_de
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: de
+  m_SharedData: {fileID: 11400000, guid: 09ccb544fe49f274e8169d85a4a50db1, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 2698860810240
+    m_Localized: "Men\xFC"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4339760615424
+    m_Localized: Volumen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13146364563456
+    m_Localized: Spielen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13406902145024
+    m_Localized: Verlassen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13180606861312
+    m_Localized: Einstellungen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13245601796096
+    m_Localized: Steuerung
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13281572147200
+    m_Localized: Speichern
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13325595561984
+    m_Localized: Verbinden
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13354649505792
+    m_Localized: Kaufen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13378674479104
+    m_Localized: Webseite
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []
